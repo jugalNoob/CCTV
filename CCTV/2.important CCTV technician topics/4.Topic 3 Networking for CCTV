@@ -1,0 +1,40 @@
+Topic 3: Networking for CCTV
+
+
+
+
+
+
+
+
+systemq.com
+
+
+This is one of the most important skills for a technician.
+
+Learn these topics in order:
+No.	Topic	    What you should understand
+1	IP Address	  Camera network address
+2	IPv4	      Example: 192.168.1.101
+3	Subnet Mask	  Network identification
+4	Gateway	      Communication outside local network
+5	DHCP	      Automatic IP assignment
+6	Static IP	  Manually configured IP
+7	LAN	          Local network
+8	WAN	          Wide Area Network
+9	DNS	          Domain name resolution
+10	Ping	      Test network connectivity
+11	PoE	          Power and data through Ethernet
+12	ONVIF	      Communication standard for compatible security devices
+
+
+
+Suppose you have:
+- Camera 1: 192.168.1.101
+- Camera 2: 192.168.1.102
+- Camera 3: 192.168.1.103
+- NVR: 192.168.1.200
+- Computer: 192.168.1.150
+All devices must have compatible network settings and unique IP addresses.
+
+

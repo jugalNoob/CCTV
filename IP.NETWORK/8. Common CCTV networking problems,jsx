@@ -1,0 +1,9 @@
+8. Common CCTV networking problems
+
+Problem	Possible         reason
+Camera offline	      Network cable disconnected
+Camera not found	  Incorrect IP address
+Video freezing	      Network congestion
+No power	         PoE switch or power problem
+IP conflict	         Two devices using the same IP
+Cannot access NVR	 Network or login issue

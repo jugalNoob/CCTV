@@ -1,0 +1,19 @@
+Topic 8: Intrusion Detection and Alarm Systems
+
+These systems detect unauthorized entry.
+
+Learn these components:
+- PIR motion sensor
+- Door contact sensor
+- Glass-break detector
+- Alarm control panel
+- Siren
+- Panic button
+- Smoke and heat detector (fire detection is a related but separate system)
+Learn the working process:
+1. Sensor detects movement or door opening.
+2. Signal goes to the alarm panel.
+3. Alarm panel checks the programmed zone.
+4. Alarm activates if the conditions are met.
+5. Control room receives an alert.
+6. Security staff investigate according to procedures.
