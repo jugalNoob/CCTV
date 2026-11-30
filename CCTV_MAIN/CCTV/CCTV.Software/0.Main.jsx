@@ -1,0 +1,1 @@
+Start with Hikvision iVMS-4200, SADP Tool, IP addressing and NVR configuration. These will give you a practical foundation for your current CCTV operator work and your future technician and engineer career.
